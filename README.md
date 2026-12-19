@@ -77,11 +77,13 @@ My day job is asking "so what does the business actually want to know?" and turn
 
 <p align="center"><sub>Tap the button, press <b>Create</b>, and the pond answers your issue with a catch in about a minute.</sub></p>
 
-*The water is still. Be the first to cast a line!*
+| | Catch | Rarity | Angler | When |
+|:-:|---|---|---|---|
+| 🐚 | **Seashell** | ⭐⭐ | [@ritikarana9999](https://github.com/ritikarana9999) | Dec 19 |
 
-<p align="center">🎣 <b>0</b> casts · 🧑‍🤝‍🧑 <b>0</b> anglers</p>
+<p align="center">🎣 <b>1</b> casts · 🧑‍🤝‍🧑 <b>1</b> anglers · 🏆 rarest so far: 🐚 <b>Seashell</b> by ritikarana9999</p>
 
-<p align="center"><b>Fishdex</b> (0/13)<br>❔ ❔ ❔ ❔ ❔ ❔ ❔ ❔ ❔ ❔ ❔ ❔ ❔</p>
+<p align="center"><b>Fishdex</b> (1/13)<br>❔ ❔ ❔ ❔ ❔ ❔ 🐚 ❔ ❔ ❔ ❔ ❔ ❔</p>
 <!-- FISHING:END -->
 
 <img src="./assets/divider-turtle.svg" width="100%" alt="">
