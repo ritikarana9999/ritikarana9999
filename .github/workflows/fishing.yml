@@ -1,0 +1,38 @@
+name: Fishing game
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: fishing          # one cast at a time, so catches never clash
+  cancel-in-progress: false
+jobs:
+  cast:
+    if: contains(github.event.issue.title, 'cast')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reel it in
+        env:
+          ANGLER: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+        run: python scripts/fishing.py
+      - name: Save the catch
+        run: |
+          git config user.name "pond-keeper[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/fishing.json
+          git diff --cached --quiet || git commit -m "🎣 new catch"
+          git push
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --body-file comment.md
+          gh issue close "$NUMBER" --reason completed
