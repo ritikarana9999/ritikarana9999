@@ -79,10 +79,11 @@ My day job is asking "so what does the business actually want to know?" and turn
 
 | | Catch | Rarity | Angler | When |
 |:-:|---|---|---|---|
+| 🦐 | **Shrimp** | ⭐ | [@kritikaranaa](https://github.com/kritikaranaa) | Dec 20 |
 | 🦐 | **Shrimp** | ⭐ | [@AmaRavi](https://github.com/AmaRavi) | Dec 19 |
 | 🐚 | **Seashell** | ⭐⭐ | [@ritikarana9999](https://github.com/ritikarana9999) | Dec 19 |
 
-<p align="center">🎣 <b>2</b> casts · 🧑‍🤝‍🧑 <b>2</b> anglers · 🏆 rarest so far: 🐚 <b>Seashell</b> by ritikarana9999</p>
+<p align="center">🎣 <b>3</b> casts · 🧑‍🤝‍🧑 <b>3</b> anglers · 🏆 rarest so far: 🐚 <b>Seashell</b> by ritikarana9999</p>
 
 <p align="center"><b>Fishdex</b> (2/13)<br>❔ 🦐 ❔ ❔ ❔ ❔ 🐚 ❔ ❔ ❔ ❔ ❔ ❔</p>
 <!-- FISHING:END -->
