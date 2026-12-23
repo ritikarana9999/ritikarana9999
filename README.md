@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=26C6DA&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Ritika+~;Business+Analyst+by+title;Data+scientist+by+habit;Cast+a+line+below+and+say+hi" alt="Hey, I'm Ritika. Business Analyst by title. Data scientist by habit.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=26C6DA&center=true&vCenter=true&width=620&lines=Hey%2C+I'm+Ritika;Business+Analyst+by+title;Data+scientist+by+habit;Cast+a+line+below+and+say+hi" alt="Hey, I'm Ritika. Business Analyst by title. Data scientist by habit.">
 </p>
 
 <p align="center">
